@@ -1,0 +1,11 @@
+services:
+  php-app:
+    build: .                  
+    container_name: php-simple
+    ports:
+      - "8080:80"             
+    networks:
+      - webnet
+networks:
+  webnet:
+    driver: bridge
